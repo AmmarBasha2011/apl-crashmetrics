@@ -3,7 +3,7 @@
  "package": "crashmetrics",
  "version": "1.0.0",
  "title": "مكتبة crashmetrics للغة APL",
- "description": "مكتبة crashmetrics للغة APL. كلمات عربية للغة APL تلف حزمة crashmetrics.",
+ "description": "حساب درجات اختبارات التصادم بأسماء عربية: القمم، ومعيار 3ms، ومعايير الإصابة.",
  "entry": "crashmetrics_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
